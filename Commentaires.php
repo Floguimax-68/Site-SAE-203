@@ -9,7 +9,7 @@
 
 function connexionBDD() /* try/catch/die connexion a la BDD */
 {
-    try // Connexion à la base de données_comm MySql avec gestion des erreurs
+    try // Connexion à la base de données_comm
     {
         $options = array(PDO::MYSQL_ATTR_INIT_COMMAND => "SET NAMES utf8");
         $database = new PDO('mysql:host=localhost;dbname=e2403223', 'e2403223', '171024', $options);
